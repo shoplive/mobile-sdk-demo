@@ -1,0 +1,18 @@
+# Copy local.properties.sample → local.properties and fill in the values.
+# local.properties is in .gitignore, so it never gets committed.
+#
+# Nothing in here is required to build. The SDK comes from a public Maven
+# repository (https://sdk.shoplive.cloud/maven-repo),
+# so there are no credentials to fill in.
+
+# Android SDK location (Android Studio fills this in for you)
+#sdk.dir=/Users/<you>/Library/Android/sdk
+
+# ── Keys for "take a tour" mode ───────────────────────────────────────────────
+# The access key and campaign key of your ShopLive account. You can also leave them
+# empty and enter the keys on the start screen.
+# Mission 8 (going live) needs an issued account: enter its stream token on the start
+# screen. A stream token is not read from this file.
+shoplive.demo.accessKey=
+shoplive.demo.campaignKey=
+

@@ -1,0 +1,15 @@
+{
+  "originHash" : "c88d2c1f0b2c1e2a581a700ecd8a9c7351fed5c3f5767675cd732b806f2ffec0",
+  "pins" : [
+    {
+      "identity" : "shoplive-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/shoplive/shoplive-sdk-ios",
+      "state" : {
+        "revision" : "f51084ea7ead351a7b469fa93d679543573c8651",
+        "version" : "3.0.6"
+      }
+    }
+  ],
+  "version" : 3
+}
